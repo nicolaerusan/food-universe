@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl:*)",
+      "Bash(export PATH=\"/opt/homebrew/bin:$PATH\")",
+      "Bash(bun:*)",
+      "Bash(/opt/homebrew/bin/bun:*)",
+      "Bash(/opt/homebrew/bin/npm -v)",
+      "Bash(ls:*)",
+      "Bash(/usr/local/bin/bun:*)",
+      "Bash(/usr/local/bin/npm -v)",
+      "Bash(NODE_OPTIONS=\"\" /usr/local/bin/bun run:*)",
+      "Bash(echo:*)",
+      "Bash(env:*)",
+      "Bash(NODE_OPTIONS=\"--dns-result-order=verbatim\" /usr/local/bin/bun run:*)",
+      "Bash(unset:*)",
+      "Bash(/usr/local/n/versions/node/13.11.0/bin/node:*)"
+    ]
+  }
+}
